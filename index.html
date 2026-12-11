@@ -1,4 +1,4 @@
-c:\Users\Student_USER\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TempState\ScreenClip\{0429E61D-AC63-485C-A7AD-3E0A16DC4738}.png<!doctype html>
+<!doctype html>
 <html lang="zh-Hant">
 <head>
   <meta charset="utf-8">
@@ -31,7 +31,7 @@ c:\Users\Student_USER\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2
 
     <div class="charts">
       <div class="panel">
-        <h2>02 每月營收趨勢（元）</h2>
+        <h2>02 每月營收與毛利率趨勢</h2>
         <div class="chart" id="trend"></div>
       </div>
       <div class="panel">
@@ -47,41 +47,33 @@ c:\Users\Student_USER\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2
     <section>
       <h2>05 核心問題分析：硬體 vs. 服務毛利率與客單價</h2>
       <p class="muted">依篩選範圍即時計算：分類毛利率 = sum(revenue - cost) / sum(revenue)、客單價 = sum(revenue) / sum(orders)，分母為 0 顯示「不適用」。</p>
-      <div id="hwsvc" class="hwsvc-grid"></div>
+      <div id="hwSvcSummary" class="compare-grid"></div>
       <h3 class="subhead">各品類毛利率比較（%）</h3>
-      <div id="marginBars" class="chart"></div>
+      <div id="marginBars"></div>
       <h3 class="subhead">分類毛利率與客單價分析表</h3>
       <div class="scroll">
-        <table class="analysis-table">
+        <table>
           <thead>
             <tr>
-              <th>業務構面 / 品類</th>
-              <th>歸屬類別</th>
+              <th>品類 / 構面</th>
+              <th>類別</th>
               <th>營收（元）</th>
               <th>成本（元）</th>
               <th>毛利（元）</th>
               <th>交易數</th>
               <th>分類毛利率</th>
-              <th>客單價（元）</th>
+              <th>客單價</th>
             </tr>
           </thead>
-          <tbody id="marginTable"></tbody>
+          <tbody id="hwSvcTable"></tbody>
         </table>
       </div>
     </section>
 
     <section>
       <h2>06 數據洞察與業務發展建議</h2>
-      <p id="insight" class="insight-highlight">請先載入資料。</p>
-      <div id="recommendation" class="insight-box">
-        <p><strong>【數據洞察 1｜硬體與服務毛利率表象相近，實則服務內部高度分化】</strong><br>
-        2025 年全年度硬體（伺服器＋網路設備）整體毛利率為 <strong>29.0%</strong>（營收 10,789,563 元、占 37.1%），略高於服務（資安服務＋維護合約）整體毛利率 <strong>28.3%</strong>（營收 18,285,183 元、占 62.9%）。但拆解細項後發現，<strong>資安服務毛利率高達 39.3%</strong>，以 29.1% 營收貢獻全公司 <strong>40.0% 總毛利（3,320,795 元）</strong>，且客單價 2,934 元為四品類最高；反觀營收最高的<strong>維護合約（9,827,118 元，占 33.8%）毛利率僅 18.8%</strong>，嚴重拉低整體服務類獲利表現。</p>
-        <p><strong>【數據洞察 2｜區域獲利結構差異與特定月份毛利異常】</strong><br>
-        三大區域中，北部營收最高（11,608,090 元，占 39.9%），但<strong>中部毛利率達 30.3%</strong>，高出北部（27.6%）與南部（27.6%）近 2.7 個百分點；此外，2025-12 雖創下全年最高營收（2,783,861 元），毛利率卻驟降至 <strong>23.4%</strong>，2025-07 更跌至全年低點 <strong>22.4%</strong>（維護合約單月毛利率僅 11.3%），顯示特定月份存在人力成本超支或季末讓利問題。</p>
-        <p><strong>【業務發展建議｜以「高毛利資安＋網路設備」為成長主軸，重整維護合約定價】</strong><br>
-        1. <strong>聚焦推廣資安服務與網路設備組合方案</strong>：優先將業務資源投入毛利率最高的資安服務（39.3%）與次高的網路設備（32.2%），於銷售伺服器（毛利率 24.5%）及續約維護合約時，搭售資安健檢或託管偵測服務（MDR），直接拉升單客毛利。<br>
-        2. <strong>實施維護合約分級定價與工時控管</strong>：針對毛利率僅 18.8% 的維護合約，重新檢討 7 月與 12 月的成本異常原因，導入標準化遠端維運與分級 SLA 計費，並將中部高毛利（30.3%）的專案控管經驗複製至北、南部。</p>
-      </div>
+      <p id="insight" class="insight-banner">請先載入資料。</p>
+      <div id="recommendation" class="recs"></div>
     </section>
 
     <section>
